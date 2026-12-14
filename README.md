@@ -4,6 +4,6 @@ Model Cards Plus (MC+) is a framework for capturing and sharing socio-technical 
 
 Read the documentation at: https://cdeiuk.github.io/model-cards-plus/
 
-'''Note: this project is under development and is not government policy.'''
+`Note: this project is under development and is not government policy.`
 
 All content is available under the Open Government Licence v3.0 [Open Government Licence (OGL)](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3), except where otherwise stated.
